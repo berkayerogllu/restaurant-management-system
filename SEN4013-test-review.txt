@@ -1,0 +1,7 @@
+SEN4013 - AI-assisted starter tests (review before use)
+
+14 proposed unit tests. No production code or pom.xml is changed. The tests were checked against the uploaded source, but not compiled/executed in the assistant environment. Run locally and record actual results. The existing contextLoads test is not part of the 14 new tests.
+
+Scope: service-layer behavior with Mockito dependencies; does not test real database queries, HTTP validation, UI, authentication or concurrent requests. RES04 mocks the existence of an overlapping reservation; it does not establish that the JPQL overlap query is correct. RES03 assumes no minimum reservation duration has been specified; confirm with your team. TBL02 assumes the intended occupied -> cleaning -> available workflow. ORD04/05/06 should be checked against the documented lifecycle and agreed requirements.
+
+Review tasks for students: explain the expected result for each case, confirm the intended transition rules, and independently extend the suite. Examples: cancellation with valid reason, served-to-cancelled README mismatch (decide correct requirement first), repository overlap at touching time boundaries with PostgreSQL, or quantity validation using the HTTP/Bean Validation layer. Do not change an expected result merely to make a failed test pass. Disclose AI assistance in Student AI Declaration.

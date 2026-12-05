@@ -1,0 +1,5 @@
+ROUND 2: AI-assisted candidate tests for student review. No execution has been performed by the assistant.
+15 new automatically discovered tests: 12 mocked service tests and 3 real PostgreSQL repository integration tests. Existing 15 tests remain unchanged. Expect 30 total tests in normal run, not a promised result.
+Integration fixtures roll back per test; use local test database only.
+Optional OrderDocumentationCheck is not picked up by default Surefire naming rules. README states cancellation is allowed at every stage; source forbids cancellation from SERVED. If the group agrees README is the intended requirement, run ./mvnw -Dtest=OrderDocumentationCheck test separately. Expected to fail against source; report actual outcome and clarify intended rule. Do not count it as part of the normal run.
+Review expected outcomes against intended requirements, test source and actual logs. Do not claim full API/UI or database coverage.
